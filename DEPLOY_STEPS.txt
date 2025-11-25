@@ -1,0 +1,56 @@
+🚀 VERCEL DEPLOYMENT STEPS
+
+✅ Step 1: Code is committed and ready
+
+Step 2: Push to GitHub
+----------------------
+If you DON'T have a GitHub repo yet:
+  1. Go to: https://github.com/new
+  2. Create a new repository named: evosai-next
+  3. Make it PUBLIC (for free Vercel)
+  4. DON'T initialize with README
+  5. Then run:
+     git remote add origin https://github.com/YOUR_USERNAME/evosai-next.git
+     git push -u origin main
+
+If you ALREADY have a GitHub repo:
+  git push
+
+Step 3: Connect to Vercel
+--------------------------
+1. Go to: https://vercel.com
+2. Sign up/Login (use GitHub account - easiest)
+3. Click "Add New Project"
+4. Import your GitHub repository (evosai-next)
+5. Vercel will auto-detect Next.js ✅
+
+Step 4: Configure Environment Variables
+----------------------------------------
+In Vercel project settings:
+1. Go to: Settings → Environment Variables
+2. Add new variable:
+   Name: NEXT_PUBLIC_API_URL
+   Value: http://localhost:3000
+   (Or your backend URL if deployed)
+3. Apply to: Production, Preview, Development
+
+Step 5: Deploy!
+--------------
+- Click "Deploy"
+- Wait 2-3 minutes
+- You'll get a link like: https://evosai-next-xxx.vercel.app
+- Share this link! 🎉
+
+Step 6: Custom Domain (Optional)
+---------------------------------
+1. Go to: Project Settings → Domains
+2. Add: evosai.ca
+3. Follow DNS instructions
+4. Wait for SSL certificate
+
+IMPORTANT NOTES:
+- Preview deployments are FREE
+- Each git push creates a new preview URL
+- Production URL stays stable
+- Backend must allow CORS for Vercel domain
+
